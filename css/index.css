@@ -8,7 +8,6 @@ body{
     align-items: center;
     justify-content: center; */
 }
-
 @media screen and (max-width: 396px) {
     body{
         margin: 156px 27.5px 165px 27.5px ;
